@@ -1,0 +1,11 @@
+
+#EXTM3U
+
+#EXTINF:-1 group-title="HABER",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="HABER",A Haber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+
+#EXTINF:-1 group-title="HABER",TGRT
+https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8
